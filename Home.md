@@ -1,5 +1,5 @@
-Welcome to the WebFileManager (WFM) wiki!
+# Welcome to the WebFileManager (WFM) wiki!
 
-[The manual are here ... (english (sorry, it's not ready))](http://webfilemanager.website-vdm.de/webfilemanager/handbuch.php?drucken=no&lang=en)
+[**The english handbook are here...** (_sorry, is still under construction_)](http://webfilemanager.website-vdm.de/webfilemanager/handbuch.php?drucken=no&lang=en)
 
-[Das Handbuch finden Sie hier ... (deutsch)](http://webfilemanager.website-vdm.de/webfilemanager/handbuch.php?drucken=no&lang=de)
+[**Das deutsche Handbuch finden Sie hier ...**](http://webfilemanager.website-vdm.de/webfilemanager/handbuch.php?drucken=no&lang=de)
